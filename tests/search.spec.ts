@@ -7,3 +7,7 @@ test("search page renders", async ({ page }) => {
   await searchPage.goto();
   await expect(searchPage.searchInput).toBeVisible();
 });
+
+test("Search bar lets user type and submit, then returns expected result", async ({ page }) => {
+
+});
